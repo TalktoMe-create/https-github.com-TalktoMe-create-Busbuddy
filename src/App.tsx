@@ -4,6 +4,7 @@
  */
 
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Header } from './components/Header';
 import { SearchFilter } from './components/SearchFilter';
 import { ArrivalCard } from './components/ArrivalCard';
@@ -405,6 +406,9 @@ export default function App() {
 
       {/* Floating Chatbot Assistant */}
       <Chatbot />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
